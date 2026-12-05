@@ -1,0 +1,101 @@
+{
+  "schema_manifesto": 1,
+  "origem": {
+    "repositorio": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular",
+    "commit": "0d4b073da96db8d015e50736d1552bbc7623224e",
+    "processo": "mvnw flyway:migrate -Dflyway.configFiles=flyway/flyway-pro.conf"
+  },
+  "geracao": {
+    "data_utc": "2026-12-05T01:54:39+00:00",
+    "java": "openjdk version \"21.0.13.0.2\" 2026-10-22 LTS",
+    "plataforma": "win32"
+  },
+  "banco": {
+    "arquivo": "calculadora-pro.db",
+    "sha256_arquivo": "4948bc0ae90de84834404c52350bb4276fcf30d8e969e951697017db1fc097f3",
+    "bytes": 5656576
+  },
+  "sha256_conteudo": "8c51b0755203a9f1c48d17302cc0ecac9d9b9021739ee2a2cbf4aa2a393c9890",
+  "versao_base": "V0074",
+  "descricao_versao_base": "Ajusta as vigências das tabelas CLASSIF_NBS_INDOP_LC e INDICADOR_OPERACAO_IBS_CBS.",
+  "aliquotas_referencia": [
+    {
+      "tributo": "CBS",
+      "valor_texto": "0.9",
+      "inicio_vigencia": "2026-01-01",
+      "fim_vigencia": "2026-12-31"
+    },
+    {
+      "tributo": "IBSUF",
+      "valor_texto": "0.1",
+      "inicio_vigencia": "2026-01-01",
+      "fim_vigencia": "2026-12-31"
+    },
+    {
+      "tributo": "IBSMun",
+      "valor_texto": "0.0",
+      "inicio_vigencia": "2026-01-01",
+      "fim_vigencia": "2026-12-31"
+    }
+  ],
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "registros_por_tabela": {
+    "AJUSTE": 0,
+    "ALIQUOTA_AD_REM": 2,
+    "ALIQUOTA_AD_REM_PRODUTO": 3,
+    "ALIQUOTA_AD_REM_SERVICO": 0,
+    "ALIQUOTA_AD_VALOREM": 46,
+    "ALIQUOTA_AD_VALOREM_PRODUTO": 331,
+    "ALIQUOTA_AD_VALOREM_SERVICO": 0,
+    "ALIQUOTA_PADRAO": 0,
+    "ALIQUOTA_REFERENCIA": 3,
+    "ANEXO": 821,
+    "APROPRIACAO_CREDITO_ADQUIRENTE": 0,
+    "ATIVIDADE_SIMPLES_NACIONAL": 15,
+    "ATOR": 90,
+    "ATOR_CLASSIFICACAO": 146,
+    "ATOR_CLASSIFICACAO_FUNDAMENTACAO": 0,
+    "CLASSIFICACAO_TRIBUTARIA": 202,
+    "CLASSIF_NBS_INDOP_LC": 3280,
+    "ENQUADRAMENTO_REGIME_SIMPLES_NACIONAL": 11,
+    "EXCECAO_AD_REM_PRODUTO": 0,
+    "EXCECAO_AD_REM_SERVICO": 0,
+    "EXCECAO_AD_VALOREM_PRODUTO": 1,
+    "EXCECAO_AD_VALOREM_SERVICO": 0,
+    "EXCECAO_NBS_APLICAVEL": 0,
+    "EXCECAO_NCM_APLICAVEL": 75,
+    "FUNDAMENTACAO_CLASSIFICACAO": 202,
+    "FUNDAMENTACAO_LEGAL": 202,
+    "GRUPO_ATOR": 17,
+    "GRUPO_DFE": 5,
+    "INDICADOR_OPERACAO_IBS_CBS": 66,
+    "LISTA_SERVICOS_LC_116": 255,
+    "MUNICIPIO": 5573,
+    "NBS": 1237,
+    "NBS_APLICAVEL": 118,
+    "NCM": 15162,
+    "NCM_APLICAVEL": 1372,
+    "PERCENTUAL_REDUCAO": 519,
+    "REDUTOR": 0,
+    "REDUTOR_COMPRA_GOVERNAMENTAL": 1,
+    "REGIME_APURACAO_SIMPLES_NACIONAL": 5,
+    "SITUACAO_ISS_PAR_ALIQUOTA_SIMPLES_NACIONAL": 10,
+    "SITUACAO_TRIBUTARIA": 25,
+    "TIPO_DFE": 18,
+    "TIPO_DFE_ATIVIDADE_SIMPLES_NACIONAL": 29,
+    "TIPO_DFE_CALCULO_SIMPLES_NACIONAL": 8,
+    "TIPO_DFE_CLASSIFICACAO": 419,
+    "TIPO_RECEITA_BRUTA_SIMPLES_NACIONAL": 14,
+    "TOMADOR_ESPECIFICO": 6,
+    "TRANSFERENCIA_CBS_ENTE_GOV": 6,
+    "TRANSICAO_ALIQUOTA_COMPRA_GOV_SIMPLES_NACIONAL": 6,
+    "TRATAMENTO_CLASSIFICACAO": 202,
+    "TRATAMENTO_TRIBUTARIO": 43,
+    "TRIBUTO": 4,
+    "TRIBUTO_SITUACAO_TRIBUTARIA": 61,
+    "UF": 28,
+    "UNIDADE_MEDIDA": 5,
+    "VERSAO_BASE_DADO": 74
+  }
+}

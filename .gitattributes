@@ -1,0 +1,8 @@
+# Finais de linha LF no repositório (CI em Linux/macOS e ferramentas Swift)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.db binary
+*.png binary
+*.pdf binary

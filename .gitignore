@@ -1,0 +1,42 @@
+# Bancos de dados gerados (publicados via Releases, nunca versionados)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/build/
+
+# Modelos de IA (baixados em tempo de execução)
+*.gguf
+*.safetensors
+/models/
+
+# Cópias locais dos repositórios oficiais (referenciados por commit, não copiados)
+/.cache/
+
+# Dados de usuário, históricos e logs — NUNCA versionar (repositório público)
+*.log
+/exports/
+/history/
+
+# Credenciais
+.env
+*.p12
+*.mobileprovision
+*.cer
+
+# Swift / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.ipa
+Payload/
+
+# Editores e SO
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+desktop.ini
