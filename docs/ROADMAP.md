@@ -7,9 +7,9 @@ Cada item só é concluído com testes e com a aprovação do usuário.
 - [x] Análise dos repositórios oficiais ([RELATORIO_FASE1.md](RELATORIO_FASE1.md))
 - [x] Decisões de arquitetura, build, distribuição e IA ([DECISOES.md](DECISOES.md))
 - [x] Repositório local, licença e avisos
-- [ ] Repositório publicado no GitHub
+- [x] Repositório publicado no GitHub
 - [x] Banco de referência reproduzível: script, hash de conteúdo e manifesto (`scripts/data_import/`)
-- [ ] Corpus de testes-ouro gerado com a API oficial
+- [x] Corpus de testes-ouro gerado com a API oficial: 277 casos, identidades verificadas (`scripts/golden/`)
 
 ## Fase 2 — Motor matemático (Swift Package, testado no Windows)
 

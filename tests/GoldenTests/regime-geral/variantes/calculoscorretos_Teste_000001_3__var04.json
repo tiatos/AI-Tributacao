@@ -1,0 +1,111 @@
+{
+  "caso": "calculoscorretos_Teste_000001_3__var04",
+  "origem": "variante de calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/calculoscorretos/Teste_000001_3.json (semente 20261204)",
+  "entrada": {
+    "id": "6194602ea71cbf9431c236de4409d920",
+    "versao": "0.0.1",
+    "dataHoraEmissao": "2026-01-01T09:50:05-03:00",
+    "municipio": 4314902,
+    "uf": "RS",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "cst": "550",
+        "cClassTrib": "550001",
+        "baseCalculo": 55.55,
+        "quantidade": 193.7,
+        "unidade": "VN",
+        "tributacaoRegular": {
+          "cst": "000",
+          "cClassTrib": "000001"
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 200,
+    "corpo": {
+      "objetos": [
+        {
+          "nObj": 1,
+          "tribCalc": {
+            "IBSCBS": {
+              "CST": "550",
+              "cClassTrib": "550001",
+              "gIBSCBS": {
+                "vBC": "55.55",
+                "gIBSUF": {
+                  "pIBSUF": "0.00",
+                  "vIBSUF": "0.00"
+                },
+                "gIBSMun": {
+                  "pIBSMun": "0.00",
+                  "vIBSMun": "0.00"
+                },
+                "vIBS": "0.00",
+                "gCBS": {
+                  "pCBS": "0.00",
+                  "vCBS": "0.00"
+                },
+                "gTribRegular": {
+                  "CSTReg": "000",
+                  "cClassTribReg": "000001",
+                  "pAliqEfetRegIBSUF": "0.10",
+                  "vTribRegIBSUF": "0.06",
+                  "pAliqEfetRegIBSMun": "0.00",
+                  "vTribRegIBSMun": "0.00",
+                  "pAliqEfetRegCBS": "0.90",
+                  "vTribRegCBS": "0.50"
+                }
+              },
+              "memoriaCalculo": {
+                "cbs": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 55,55, sendo que esta operação não possui alíquota.",
+                "ibsUF": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 55,55, sendo que esta operação não possui alíquota.",
+                "ibsMun": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 55,55, sendo que esta operação não possui alíquota."
+              }
+            }
+          },
+          "calculoSimulado": false
+        }
+      ],
+      "total": {
+        "tribCalc": {
+          "IBSCBSTot": {
+            "vBCIBSCBS": "55.55",
+            "gIBS": {
+              "gIBSUF": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gCBS": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vCBS": "0.00",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gMono": {
+              "vIBSMono": "0.00",
+              "vCBSMono": "0.00",
+              "vIBSMonoReten": "0.00",
+              "vCBSMonoReten": "0.00",
+              "vIBSMonoRet": "0.00",
+              "vCBSMonoRet": "0.00"
+            }
+          }
+        }
+      }
+    }
+  }
+}

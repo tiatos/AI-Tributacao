@@ -1,0 +1,42 @@
+{
+  "caso": "validacoes_Teste_validacao_88",
+  "origem": "calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/validacoes/Teste_validacao_88.json",
+  "entrada": {
+    "id": "507f1f77bcf86cd799439011",
+    "versao": "1.0.0",
+    "dataHoraEmissao": "2027-01-01T00:00:00-03:00",
+    "municipio": 1200013,
+    "uf": "AC",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "000",
+        "baseCalculo": 200,
+        "cClassTrib": "0000011",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 10,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 400,
+    "corpo": {
+      "detail": "Um ou mais campos são inválidos - [itens[0].cClassTrib: tamanho deve ser entre 6 e 6] ",
+      "instance": "/api/calculadora/regime-geral",
+      "status": 400,
+      "title": "Campos inválidos.",
+      "type": "http://127.0.0.1/errors/erro-de-sistema-nao-previsto",
+      "timestamp": "<removido: hora do processamento>"
+    }
+  }
+}

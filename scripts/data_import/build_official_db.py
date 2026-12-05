@@ -165,7 +165,7 @@ def main() -> None:
         **describe(out),
     }
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"Banco: {out}\nSHA-256 arquivo: {digest}\n"
           f"SHA-256 conteúdo: {manifest['sha256_conteudo']}\nManifesto: {MANIFEST}")
 

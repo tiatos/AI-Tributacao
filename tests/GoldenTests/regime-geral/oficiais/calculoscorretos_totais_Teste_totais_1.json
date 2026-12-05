@@ -1,0 +1,95 @@
+{
+  "caso": "calculoscorretos_totais_Teste_totais_1",
+  "origem": "calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/calculoscorretos/totais/Teste_totais_1.json",
+  "entrada": {
+    "id": "6194602ea71cbf9431c236de4409d920",
+    "versao": "0.0.1",
+    "dataHoraEmissao": "2027-01-01T09:50:05-03:00",
+    "municipio": 4314902,
+    "uf": "RS",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "09024000",
+        "cst": "000",
+        "cClassTrib": "000001",
+        "baseCalculo": 200,
+        "quantidade": 1,
+        "unidade": "LT",
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      },
+      {
+        "numero": 2,
+        "ncm": "24021000",
+        "cst": "000",
+        "cClassTrib": "000001",
+        "baseCalculo": 200,
+        "quantidade": 1,
+        "unidade": "LT",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "LT",
+          "impostoInformado": 0,
+          "cClassTrib": "000000"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05,
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      },
+      {
+        "numero": 3,
+        "nbs": "114052200",
+        "cst": "510",
+        "cClassTrib": "510002",
+        "baseCalculo": 200,
+        "quantidade": 1,
+        "unidade": "LT",
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      },
+      {
+        "numero": 4,
+        "ncm": "27101259",
+        "cst": "620",
+        "cClassTrib": "620001",
+        "baseCalculo": 200,
+        "quantidade": 10,
+        "unidade": "LT"
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 404,
+    "corpo": null,
+    "nao_deterministico": {
+      "motivo": "a API oficial retorna um entre vários erros possíveis (itens processados em paralelo)",
+      "detalhes_observados": [
+        "Classificação tributária não encontrada para código 000000 e data 2027-01-01 (Imposto Seletivo)",
+        "Classificação tributária não encontrada para código 510002 e data 2027-01-01 (CBS e IBS)"
+      ],
+      "corpo_exemplo": {
+        "detail": "Classificação tributária não encontrada para código 000000 e data 2027-01-01 (Imposto Seletivo)",
+        "instance": "/api/calculadora/regime-geral",
+        "status": 404,
+        "title": "Classificação tributária não encontrada",
+        "type": "http://127.0.0.1/errors/classificacao-tributaria-nao-encontrada",
+        "timestamp": "<removido: hora do processamento>"
+      }
+    }
+  }
+}

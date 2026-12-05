@@ -1,0 +1,38 @@
+{
+  "caso": "validacoes_Teste_validacao_15_ImpostoSeletivoNaoInformadoException",
+  "origem": "calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/validacoes/Teste_validacao_15_ImpostoSeletivoNaoInformadoException.json",
+  "entrada": {
+    "id": "6194602ea71cbf9431c236de4409d920",
+    "versao": "0.0.1",
+    "dataHoraEmissao": "2027-01-01T09:50:05-03:00",
+    "municipio": 4314902,
+    "uf": "RS",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "cst": "000",
+        "cClassTrib": "000001",
+        "baseCalculo": 200,
+        "quantidade": 1,
+        "unidade": "LT",
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 422,
+    "corpo": {
+      "detail": "Dados do Imposto Seletivo devem ser informados para NCM 24021000 e data 2027-01-01",
+      "instance": "/api/calculadora/regime-geral",
+      "status": 422,
+      "title": "Dados do Imposto Seletivo não informados",
+      "type": "http://127.0.0.1/errors/dados-imposto-seletivo-nao-informados",
+      "timestamp": "<removido: hora do processamento>"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "caso": "calculoscorretos_Teste_000001_6__var12",
+  "origem": "variante de calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/calculoscorretos/Teste_000001_6.json (semente 20261204)",
+  "entrada": {
+    "id": "6194602ea71cbf9431c236de4409d920",
+    "versao": "0.0.1",
+    "dataHoraEmissao": "2028-01-01T09:50:05-03:00",
+    "municipio": 4314902,
+    "uf": "RS",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "87032100",
+        "cst": "000",
+        "cClassTrib": "000001",
+        "baseCalculo": 13346.15,
+        "quantidade": 459.1,
+        "unidade": "UN",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 13346.15,
+          "quantidade": 1,
+          "unidade": "UN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05,
+          "impostoSeletivo": {
+            "adValorem": 5.27
+          }
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 200,
+    "corpo": {
+      "objetos": [
+        {
+          "nObj": 1,
+          "tribCalc": {
+            "IS": {
+              "CSTIS": "000",
+              "cClassTribIS": "000001",
+              "vBCIS": "13346.15",
+              "pIS": "5.27",
+              "uTrib": "UN",
+              "qTrib": "1",
+              "vIS": "703.34",
+              "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 13.346,15, com alíquota ad valorem de 5,27%. A alíquota ad rem é de 0,00."
+            },
+            "IBSCBS": {
+              "CST": "000",
+              "cClassTrib": "000001",
+              "gIBSCBS": {
+                "vBC": "14049.49",
+                "gIBSUF": {
+                  "pIBSUF": "0.05",
+                  "vIBSUF": "7.02"
+                },
+                "gIBSMun": {
+                  "pIBSMun": "0.05",
+                  "vIBSMun": "7.02"
+                },
+                "vIBS": "14.04",
+                "gCBS": {
+                  "pCBS": "8.40",
+                  "vCBS": "1180.16"
+                }
+              },
+              "memoriaCalculo": {
+                "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14.049,49, com alíquota de 8,40%.",
+                "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14.049,49, com alíquota de 0,05%.",
+                "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 14.049,49, com alíquota de 0,05%."
+              }
+            }
+          },
+          "calculoSimulado": true
+        }
+      ],
+      "total": {
+        "tribCalc": {
+          "ISTot": {
+            "vIS": "703.34"
+          },
+          "IBSCBSTot": {
+            "vBCIBSCBS": "14049.49",
+            "gIBS": {
+              "gIBSUF": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSUF": "7.02"
+              },
+              "gIBSMun": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSMun": "7.02"
+              },
+              "vIBS": "14.04",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gCBS": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vCBS": "1180.16",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gMono": {
+              "vIBSMono": "0.00",
+              "vCBSMono": "0.00",
+              "vIBSMonoReten": "0.00",
+              "vCBSMonoReten": "0.00",
+              "vIBSMonoRet": "0.00",
+              "vCBSMonoRet": "0.00"
+            }
+          }
+        }
+      }
+    }
+  }
+}

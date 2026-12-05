@@ -1,0 +1,175 @@
+{
+  "caso": "calculoscorretos_compras-governamentais_entrada__var03",
+  "origem": "variante de calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/calculoscorretos/compras-governamentais/entrada.json (semente 20261204)",
+  "entrada": {
+    "id": "507f1f77bcf86cd799439011",
+    "versao": "1.0.0",
+    "dataHoraEmissao": "2029-06-03T03:00:00-03:00",
+    "municipio": 1200013,
+    "uf": "AC",
+    "gCompraGov": {
+      "tpEnteGov": 2,
+      "tpOperGov": 1
+    },
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": 408.9,
+        "unidade": "VN",
+        "cst": "550",
+        "baseCalculo": 1.11,
+        "cClassTrib": "550001",
+        "tributacaoRegular": {
+          "cst": "200",
+          "cClassTrib": "200032"
+        },
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 1.11,
+          "cClassTrib": "000001",
+          "unidade": "VN",
+          "quantidade": 1,
+          "impostoInformado": 0
+        },
+        "aliquotasNominais": {
+          "cbs": 8.5,
+          "ibsEstadual": 1.6,
+          "ibsMunicipal": 0.25,
+          "impostoSeletivo": {
+            "adValorem": 14,
+            "adRem": 21.3
+          }
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 200,
+    "corpo": {
+      "oper": {
+        "gCompraGov": {
+          "tpEnteGov": 2,
+          "pRedutor": "0.00",
+          "tpOperGov": 1
+        }
+      },
+      "objetos": [
+        {
+          "nObj": 1,
+          "tribCalc": {
+            "IS": {
+              "CSTIS": "000",
+              "cClassTribIS": "000001",
+              "vBCIS": "1.11",
+              "pIS": "14.00",
+              "pISEspec": "21.30",
+              "adRemIS": "21.30",
+              "uTrib": "VN",
+              "qTrib": "1",
+              "vIS": "21.46",
+              "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 1,11, com alíquota ad valorem de 14,00%. A alíquota ad rem é de 21,30."
+            },
+            "IBSCBS": {
+              "CST": "550",
+              "cClassTrib": "550001",
+              "gIBSCBS": {
+                "vBC": "22.57",
+                "gIBSUF": {
+                  "pIBSUF": "0.00",
+                  "gRed": {
+                    "pRedAliq": "0.00",
+                    "pAliqEfet": "0.00"
+                  },
+                  "vIBSUF": "0.00"
+                },
+                "gIBSMun": {
+                  "pIBSMun": "0.00",
+                  "gRed": {
+                    "pRedAliq": "0.00",
+                    "pAliqEfet": "0.00"
+                  },
+                  "vIBSMun": "0.00"
+                },
+                "vIBS": "0.00",
+                "gCBS": {
+                  "pCBS": "0.00",
+                  "gRed": {
+                    "pRedAliq": "0.00",
+                    "pAliqEfet": "0.00"
+                  },
+                  "vCBS": "0.00"
+                },
+                "gTribRegular": {
+                  "CSTReg": "200",
+                  "cClassTribReg": "200032",
+                  "pAliqEfetRegIBSUF": "1.08",
+                  "vTribRegIBSUF": "0.24",
+                  "pAliqEfetRegIBSMun": "0.00",
+                  "vTribRegIBSMun": "0.00",
+                  "pAliqEfetRegCBS": "3.06",
+                  "vTribRegCBS": "0.69"
+                },
+                "gTribCompraGov": {
+                  "pAliqIBSUF": "0.00",
+                  "vTribIBSUF": "0.00",
+                  "pAliqIBSMun": "0.00",
+                  "vTribIBSMun": "0.00",
+                  "pAliqCBS": "0.00",
+                  "vTribCBS": "0.00"
+                }
+              },
+              "memoriaCalculo": {
+                "cbs": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 22,57, sendo que esta operação não possui alíquota.",
+                "ibsUF": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 22,57, sendo que esta operação não possui alíquota.",
+                "ibsMun": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 22,57, sendo que esta operação não possui alíquota."
+              }
+            }
+          },
+          "calculoSimulado": true
+        }
+      ],
+      "total": {
+        "tribCalc": {
+          "ISTot": {
+            "vIS": "21.46"
+          },
+          "IBSCBSTot": {
+            "vBCIBSCBS": "22.57",
+            "gIBS": {
+              "gIBSUF": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gCBS": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vCBS": "0.00",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gMono": {
+              "vIBSMono": "0.00",
+              "vCBSMono": "0.00",
+              "vIBSMonoReten": "0.00",
+              "vCBSMonoReten": "0.00",
+              "vIBSMonoRet": "0.00",
+              "vCBSMonoRet": "0.00"
+            }
+          }
+        }
+      }
+    }
+  }
+}

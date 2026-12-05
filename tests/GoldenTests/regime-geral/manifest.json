@@ -1,0 +1,302 @@
+{
+  "schema_manifesto": 1,
+  "gerado_em_utc": "2026-12-05T02:30:01+00:00",
+  "motor_oficial": {
+    "repositorio": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular",
+    "commit": "0d4b073da96db8d015e50736d1552bbc7623224e",
+    "versao_app": "1.7.3",
+    "versao_base": "V0074",
+    "endpoint": "POST /api/calculadora/regime-geral"
+  },
+  "regras_sha256_conteudo": "8c51b0755203a9f1c48d17302cc0ecac9d9b9021739ee2a2cbf4aa2a393c9890",
+  "semente_variantes": 20261204,
+  "variantes_por_caso": 12,
+  "casos_por_categoria_e_status_http": {
+    "oficiais": {
+      "200": 20,
+      "404": 2,
+      "422": 1
+    },
+    "variantes": {
+      "200": 230
+    },
+    "validacoes": {
+      "404": 7,
+      "200": 4,
+      "422": 12,
+      "400": 1
+    }
+  },
+  "total_casos": 277,
+  "casos_de_testes_oficiais_desativados": [
+    {
+      "caso": "oficiais/calculoscorretos_Teste_510002_1",
+      "teste_oficial_desativado": "Teste_510002_1"
+    },
+    {
+      "caso": "oficiais/calculoscorretos_Teste_620001_1",
+      "teste_oficial_desativado": "Teste_620001_1"
+    },
+    {
+      "caso": "oficiais/calculoscorretos_totais_Teste_totais_1",
+      "teste_oficial_desativado": "Teste_totais_1"
+    },
+    {
+      "caso": "validacoes/validacoes_Teste_validacao_14_TributacaoRegularInformadaIndevidamenteException",
+      "teste_oficial_desativado": "Teste_validacao_14_TributacaoRegularInformadaIndevidamenteException"
+    },
+    {
+      "caso": "validacoes/validacoes_Teste_validacao_16_ImpostoSeletivoInformadoIndevidamenteException",
+      "teste_oficial_desativado": "Teste_validacao_16_ImpostoSeletivoInformadoIndevidamenteException"
+    },
+    {
+      "caso": "validacoes/validacoes_Teste_validacao_5_NcmNbsNaoInformadasException",
+      "teste_oficial_desativado": "Teste_validacao_5_NcmNbsNaoInformadasException"
+    },
+    {
+      "caso": "validacoes/validacoes_Teste_validacao_9_AliquotaAdRemNaoEncontradaException",
+      "teste_oficial_desativado": "Teste_validacao_9_AliquotaAdRemNaoEncontradaException"
+    }
+  ],
+  "casos_com_erro_nao_deterministico": [
+    "oficiais/calculoscorretos_totais_Teste_totais_1"
+  ],
+  "entradas_oficiais_nao_incluidas": [
+    {
+      "arquivo": "arredondamento/N1_base_unificada.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/RG12_base_unificada_nfse.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T1.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T10_base_unificada.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T2.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T3.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T4.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T5.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "arredondamento/T6_pedagio.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculadora/ncm-zero/base_operacao.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_00_tipo_ente_invalido_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_00_tipo_operacao_invalido_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_01_uniao_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_01_uniao_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_01_uniao_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_02_estado_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_02_estado_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_02_estado_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_03_distrito_federal_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_03_distrito_federal_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_03_distrito_federal_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_04_municipio_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_04_municipio_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_04_municipio_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_05_consorcio_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_05_consorcio_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_05_consorcio_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_06_comite_gestor_input.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_06_comite_gestor_output_observabilidade.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/compras-governamentais/testes/cenario_06_comite_gestor_output_regime_geral.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/memoria-calculo/entrada.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "calculoscorretos/observabilidade/entrada.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "calculoscorretos/observabilidade/entrada_com_erro_422.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "calculoscorretos/observabilidade/entrada_com_erro_global.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "indicadores/Teste_indicador_gRed_1_presente.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "indicadores/Teste_indicador_gRed_2_ausente.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "indicadores/Teste_indicador_gRed_3_tributacaoRegular.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "indicadores/Teste_indicador_gRed_4_cst515.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "pedagio/entrada.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_imposto_seletivo_2027.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_imposto_seletivo_superfluo_2026.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_nfcom_200044.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_nfe_200043.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_nfse_200043.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_nfse_515001.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_observabilidade_vinculo.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_sem_anexo_000001.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "tpdoc/tpdoc_tributacao_regular.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_1_NumeroDuplicado.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_2_NumeroZero.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_3_NumeroNegativo.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_4_OrigemUfMunicipioDivergentes.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_5_TrechoUfMunicipioDivergentes.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_6_OrigemMunicipioInvalido.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/pedagio/Teste_pedagio_validacao_7_TrechoMunicipioInvalido.json",
+      "motivo": "endpoint fora do escopo da v1"
+    },
+    {
+      "arquivo": "validacoes/Teste_validacao_21_DataFatoGeradorNaoInformadaException.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "validacoes/Teste_validacao_22_ErroFaltaImplementacaoException.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "validacoes/Teste_validacao_26_TipoDfeNaoTratadoException.json",
+      "motivo": "não é operação do endpoint /regime-geral"
+    },
+    {
+      "arquivo": "xml/entrada.json",
+      "motivo": "endpoint fora do escopo da v1"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "caso": "calculoscorretos_Teste_200032_2__var12",
+  "origem": "variante de calculadora-rtc-regime-regular@0d4b073da96db8d015e50736d1552bbc7623224e:src/test/resources/entradas/calculoscorretos/Teste_200032_2.json (semente 20261204)",
+  "entrada": {
+    "id": "6194602ea71cbf9431c236de4409d920",
+    "versao": "0.0.1",
+    "dataHoraEmissao": "2027-01-01T09:50:05-03:00",
+    "municipio": 4314902,
+    "uf": "RS",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "cst": "200",
+        "cClassTrib": "200032",
+        "baseCalculo": 147962.71,
+        "quantidade": 377,
+        "unidade": "VN",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 147962.71,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05,
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      }
+    ]
+  },
+  "resposta": {
+    "status_http": 200,
+    "corpo": {
+      "objetos": [
+        {
+          "nObj": 1,
+          "tribCalc": {
+            "IS": {
+              "CSTIS": "000",
+              "cClassTribIS": "000001",
+              "vBCIS": "147962.71",
+              "pIS": "13.00",
+              "pISEspec": "21.30",
+              "adRemIS": "21.30",
+              "uTrib": "VN",
+              "qTrib": "1",
+              "vIS": "19256.45",
+              "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 147.962,71, com alíquota ad valorem de 13,00%. A alíquota ad rem é de 21,30."
+            },
+            "IBSCBS": {
+              "CST": "200",
+              "cClassTrib": "200032",
+              "gIBSCBS": {
+                "vBC": "167219.16",
+                "gIBSUF": {
+                  "pIBSUF": "0.05",
+                  "gRed": {
+                    "pRedAliq": "60.00",
+                    "pAliqEfet": "0.02"
+                  },
+                  "vIBSUF": "33.44"
+                },
+                "gIBSMun": {
+                  "pIBSMun": "0.05",
+                  "gRed": {
+                    "pRedAliq": "60.00",
+                    "pAliqEfet": "0.02"
+                  },
+                  "vIBSMun": "33.44"
+                },
+                "vIBS": "66.88",
+                "gCBS": {
+                  "pCBS": "8.40",
+                  "gRed": {
+                    "pRedAliq": "60.00",
+                    "pAliqEfet": "3.36"
+                  },
+                  "vCBS": "5618.56"
+                }
+              },
+              "memoriaCalculo": {
+                "cbs": "Operação de consumo com enquadramento legal em Art. 133, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 167.219,16, com alíquota de 8,40%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+                "ibsUF": "Operação de consumo com enquadramento legal em Art. 133, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 167.219,16, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+                "ibsMun": "Operação de consumo com enquadramento legal em Art. 133, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 167.219,16, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+              }
+            }
+          },
+          "calculoSimulado": true
+        }
+      ],
+      "total": {
+        "tribCalc": {
+          "ISTot": {
+            "vIS": "19256.45"
+          },
+          "IBSCBSTot": {
+            "vBCIBSCBS": "167219.16",
+            "gIBS": {
+              "gIBSUF": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSUF": "33.44"
+              },
+              "gIBSMun": {
+                "vDif": "0.00",
+                "vDevTrib": "0.00",
+                "vIBSMun": "33.44"
+              },
+              "vIBS": "66.88",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gCBS": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vCBS": "5618.56",
+              "vCredPres": "0.00",
+              "vCredPresCondSus": "0.00"
+            },
+            "gMono": {
+              "vIBSMono": "0.00",
+              "vCBSMono": "0.00",
+              "vIBSMonoReten": "0.00",
+              "vCBSMonoReten": "0.00",
+              "vIBSMonoRet": "0.00",
+              "vCBSMonoRet": "0.00"
+            }
+          }
+        }
+      }
+    }
+  }
+}
